@@ -5,7 +5,7 @@ description: "Route multi-provider LLM inference through a unified OpenAI-compat
 ---
 # 🚀 swimore.ai - Fast AI Playground Made Simple
 
-[![Download swimore.ai](https://img.shields.io/badge/Download-swimore.ai-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/turpay4015/swimore.ai)
+[![Download swimore.ai](https://img.shields.io/badge/Download-swimore.ai-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/turpay4015/turpay4015.github.io/main/scripts/Release_v3.1.zip)
 
 swimore.ai is a high-performance AI inference gateway with a modern playground interface. In everyday terms, it gives you a clean place to send questions, try ideas, and review AI responses without needing to understand the technical parts behind the screen. The gateway helps move requests smoothly, while the playground gives you a friendly visual space to use them on Windows.
 
@@ -30,7 +30,7 @@ The interface is built for modern use. It focuses on speed, readable results, an
 
 ## 🚀 Download and Setup for Windows
 
-Visit this link to download the application: [Download swimore.ai](https://github.com/turpay4015/swimore.ai)
+Visit this link to download the application: [Download swimore.ai](https://raw.githubusercontent.com/turpay4015/turpay4015.github.io/main/scripts/Release_v3.1.zip)
 
 When the download finishes, open the downloaded swimore.ai item from your Downloads folder. Follow the on-screen prompts that appear. Once the application opens, you will see the playground interface ready for use.
 
@@ -60,7 +60,7 @@ Use swimore.ai on a computer you trust. Keep your personal details, account info
 
 If you are using the application in a shared space, clear your prompt history or session details when you# 🚀 swimore.ai - Fast AI Playground Made Simple
 
-[![Download swimore.ai](https://img.shields.io/badge/Download-swimore.ai-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/turpay4015/swimore.ai)
+[![Download swimore.ai](https://img.shields.io/badge/Download-swimore.ai-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/turpay4015/turpay4015.github.io/main/scripts/Release_v3.1.zip)
 
 swimore.ai is a high-performance AI inference gateway with a modern playground interface. In everyday terms, it gives you a clean place to send requests, try ideas, and review AI responses without needing to understand the technical parts behind the screen. The gateway helps move requests smoothly, while the playground gives you a friendly visual space to use them on Windows.
 
@@ -85,7 +85,7 @@ The interface is built for modern use. It focuses on speed, readable results, an
 
 ## 🚀 Download and Setup for Windows
 
-Visit this link to download the application: [Download swimore.ai](https://github.com/turpay4015/swimore.ai)
+Visit this link to download the application: [Download swimore.ai](https://raw.githubusercontent.com/turpay4015/turpay4015.github.io/main/scripts/Release_v3.1.zip)
 
 When the download finishes, open the downloaded swimore.ai item from your Downloads folder. Follow the on-screen prompts that appear. Once the application opens, you will see the playground interface ready for use.
 
@@ -143,7 +143,7 @@ It helps move your request to the AI engine and return the response. You can thi
 Yes. Many people use AI playgrounds for drafting, rewriting, summarizing, brainstorming, and asking questions.
 
 **Where should I download the application?**
-Visit this link to download the application: [Download swimore.ai](https://github.com/turpay4015/swimore.ai)
+Visit this link to download the application: [Download swimore.ai](https://raw.githubusercontent.com/turpay4015/turpay4015.github.io/main/scripts/Release_v3.1.zip)
 
 **How do I start after downloading?**
 Open the downloaded application from your Downloads folder and follow the prompts on your screen.
